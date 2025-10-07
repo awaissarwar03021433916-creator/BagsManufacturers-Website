@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="../output.css" rel="stylesheet">
+  <title>ImageUpload</title>
+  <link rel="icon" type="image/png" href="../images/title.jpg">
+  
+
+</head>
+<body class="bg-slate-950">
+
+<nav class="w-full h-16 bg-amber-800 flex justify-between px-4 md:px-7 mb-1 shadow-2xl">
+  <!-- hamburger -->
+
+    <div class="text-lg text-white mt-3 font-serif"><a href="index.html">Bags Manufacturers</a></div>
+ 
+    <!-- hamburger -->
+   
+    <ul class="md:flex items-center gap-4 font-semibold hidden">
+      <a href="index.html"><li class="cursor-pointer hover:text-white">Home</li></a>
+      <a href="aboutus.html"><li class="cursor-pointer hover:text-white">About Us</li></a>
+      <a href="customer.html"> <li class="cursor-pointer hover:text-white">Our Customers</li></a>
+       </ul> 
+        <div class="hidden md:block text-lg text-white mt-3 cursor-pointer font-serif"> <a href="contactform.html"> Contact us  </a>
+        </div>
+    <!-- rightside -->
+       <div class="md:hidden"> 
+
+         <a href="index.html"> <button id="hamburger" class="cursor-pointer text-2xl mt-2 text-white focus:outline-none"> &#9776; </button></a>
+        
+        </div> 
+  </nav> 
+  <div class="p-4 max-w-xl px-8 bg-white flex flex-col justify-center items-center mt-10">
+  <input class="bg-amber-50 text-xl text-black px-3.5 py-4 mt-4 rounded-lg w-[400px]" type="file" id="imageInput" accept="image/*">
+<img id="preview" style="display:none; max-width:200px; margin-top:10px;">
+<div>
+<button class="bg-blue-500 text-white px-3 py-1.5 mt-4  mb-7 rounded-xl hover:bg-blue-700 hover:text-black " type="button" onclick="uploadImageAndSend()">Upload & Send</button>
+</div>
+</div>
+
+   <img id="preview" style="display:none; max-width:200px; margin-top:10px;">
+
+  <!-- Footer -->
+   
+ <footer >
+        <div class="bg-gray-900 text-white py-10 grid grid-cols-4 mb-7 md:grid-cols-4 gap-x-20 px-8 md:px-12">
+           <!-- by me code -->
+            <div class="    hidden md:block   mb-6 md:mb-0">
+                <h3 class="text-xl font-bold mb-2">Company</h3>
+                <p class="text-gray-400">© 2025 Bag Manufacturers. All rights reserved.</p>
+                <p class="   text-gray-400">Designed by M.AwaisSarwar by ❤</p>
+            </div>
+            
+            <!-- page links -->
+          
+            <div class="  mb-6 md:mb-0 pl-4">
+                <h3 class="text-xl font-bold mb-2">Quick Links</h3>
+                <ul>
+                    <li><a href="index.html" class="text-gray-400 hover:text-blue-300"> Home</a></li>
+                    <li><a href="aboutus.html" class="text-gray-400 hover:text-blue-300">About Us</a></li>
+                    <li><a href="imageupload.html" class="text-gray-400 hover:text-blue-300">Products</a></li>
+                    <li><a href="contactform.html" class="text-gray-400 hover:text-blue-300">Contact</a></li>
+                </ul>
+            </div>
+
+
+            <!-- social links -->
+              <div class="  mb-6 md:mb-0 pl-4">
+                <h3 class="text-xl font-bold mb-2">Social Links</h3>
+                <ul>
+                      <li>
+    <a href="https://www.facebook.com/share/1CgZ7qwRuW/?mibextid=wwXIfr" target="_blank" class="text-gray-400 hover:text-blue-300 flex items-center space-x-2"><i class="fab fa-facebook"></i><span>Facebook</span></a></li>
+    <a href="https://www.facebook.com/share/1CgZ7qwRuW/?mibextid=wwXIfr" target="_blank" class="text-gray-400 hover:text-blue-300 flex items-center space-x-2"><i class="fab fa-instagram"></i><span>Instagram</span></a></li>
+    <a href="loc-tim.html" class="text-gray-400 hover:text-blue-300 flex items-center space-x-2 mb-1"><i class="fas fa-map-marker-alt"></i><span>Location</span></a></li>
+    <button onclick="openWhatsApp()" class="bg-blue-500 p-1.5 text-sm rounded-xl text-white cursor-pointer hover:text-black hover:bg-blue-600"> <span>Whatsapp</span></button>
+                </ul>
+            </div>
+            
+            <!-- Contact Info -->
+            <div class="  mb-4 md:mb-0 pl-6">
+                <h3 class="text-xl font-bold mb-2">Contact Us</h3>
+                <p class="text-gray-400">Email: 
+                <input id="query" type="text" placeholder="Your Query" class="p-1 rounded text-black outline-none mb-3 bg-amber-50 w-40 md:w-60">
+                </p>
+               <a href="contactform.html"> <button class="bg-blue-500 p-1.5 text-sm rounded-xl mt-[30px] text-white cursor-pointer hover:text-black hover:bg-blue-600">Submit</button></a>
+            
+                 
+
+        </div>
+           <div class="   md:hidden  text-center mt-10 col-span-4">
+            <p class="text-gray-400">© 2025 Bag Manufacturers. All rights reserved.</p>
+             <p class="   text-gray-400">Designed by M.AwaisSarwar by ❤</p>
+           </div>
+                        
+ </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  <script src="../js/sample.js"></script>
+</body>
+</html>

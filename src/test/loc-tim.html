@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link href="../output.css" rel="stylesheet">
+    <title>Bags manufacturers</title>
+    <link rel="icon" type="image/png" href="../images/title.jpg">
+</head>
+<body class="bg-slate-950">
+    
+ <nav class="w-full h-16 bg-amber-800 flex justify-between px-4 md:px-7 mb-1 shadow-2xl">
+   <!-- hamburger -->
+     <div class="text-lg text-white mt-3 font-serif"><a href="index.html">Bags Manufacturers</a></div>
+      <!-- hamburger --> <ul class="md:flex items-center gap-4 font-semibold hidden"> 
+        <a href="index.html"><li class="cursor-pointer hover:text-white">Home</li> </a>
+        <a href="aboutus.html"><li class="cursor-pointer hover:text-white">About Us</li> </a>
+         <a href="customer.html"> <li class="cursor-pointer hover:text-white">Our Customers</li></a>
+       </ul> 
+        <div class="hidden md:block text-lg text-white mt-3 cursor-pointer font-serif"> <a href="contactform.html"> Contact us  </a>
+        </div>
+        <!-- rightside --> 
+         <div class="md:hidden"> 
+
+         <a href="index.html"> <button id="hamburger" class="  cursor-pointer text-2xl mt-2 text-white focus:outline-none"> &#9776; </button></a>
+        
+        </div> 
+</nav>
+ 
+
+  <!-- sidebar menu code start -->
+   <!-- sidebar menu code end -->
+
+    <!-- timing code start -->
+     <div class="flex flex-wrap justify-center items-center py-6">
+        <h1 class="text-2xl text-white  font-bold font-serif">Our Meeting Timings</h1>
+    </div>
+    <div class="w-50 h-1 border-b-4 border-amber-800 mt-3 rounded-2xl md:w-80 mb-12 mx-auto"></div>
+
+<div class="bg-blue-900 text-white mt-8 text-sm max-w-md rounded-lg overflow-hidden md:w-sm mx-auto shadow-lg">
+  <table class="table-auto w-full text-center border-collapse">
+    <!-- Headings -->
+    <thead class="bg-blue-800 font-semibold">
+<tr>
+  <th class="px-2 py-2 text-lg md:text-2xl">Days</th>
+  <th class="px-2 py-2 text-lg md:text-2xl">Time</th>
+  <th class="px-2 py-2 text-lg md:text-2xl">Status</th>
+</tr>
+
+    </thead>
+
+     
+    <tbody>
+      <tr>
+        <td class="px-2 py-1 cursor-pointer hover:text-blue-300">Mon</td>
+        <td class="px-2 py-1 cursor-pointer hover:text-blue-300">12:00pm - 6:00pm</td>
+        <td class="px-2 py-1 text-green-400 cursor-pointer hover:text-blue-300">Open</td>
+      </tr>
+      <tr>
+        <td class="px-2 py-1 cursor-pointer hover:text-blue-300" >Tue</td>
+        <td class="px-2 py-1 cursor-pointer hover:text-blue-300">12:00pm - 6:00pm</td>
+        <td class="px-2 py-1 text-green-400 cursor-pointer hover:text-blue-300">Open</td>
+      </tr>
+      <tr>
+        <td class="px-2 py-1 cursor-pointer hover:text-blue-300">Wed</td>
+        <td class="px-2 py-1 cursor-pointer hover:text-blue-300">12:00pm - 6:00pm</td>
+        <td class="px-2 py-1 text-green-400 font-bold cursor-pointer hover:text-blue-300">Open</td>
+      </tr>
+      <tr>
+        <td class="px-2 py-1 cursor-pointer hover:text-blue-300">Thu</td>
+        <td class="px-2 py-1 cursor-pointer hover:text-blue-300">12:00pm - 6:00pm</td>
+        <td class="px-2 py-1 text-green-400 cursor-pointer hover:text-blue-300">Open</td>
+      </tr>
+      <tr>
+        <td class="px-2 py-1 cursor-pointer hover:text-blue-300">Fri</td>
+        <td class="px-2 py-1 cursor-pointer hover:text-blue-300">12:00pm - 6:00pm</td>
+        <td class="px-2 py-1 text-green-400 cursor-pointer hover:text-blue-300">Open</td>
+      </tr>
+      <tr>
+        <td class="px-2 py-1 cursor-pointer hover:text-blue-300">Sat</td>
+        <td class="px-2 py-1 cursor-pointer hover:text-blue-300">12:00pm - 6:00pm</td>
+        <td class="px-2 py-1 text-green-400 cursor-pointer hover:text-blue-300">Open</td>
+      </tr>
+      <tr>
+        <td class="px-2 py-1 cursor-pointer hover:text-blue-300">Sun</td>
+        <td class="px-2 py-1 cursor-pointer hover:text-blue-300">12:00pm - 6:00pm</td>
+        <td class="px-2 py-1 text-green-400 cursor-pointer hover:text-blue-300">Open</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- appointment button code   -->
+ <div class="flex justify-center mt-8 mb-12">
+   <button onclick="phonecall()" class="bg-blue-500 hover:bg-blue-700 cursor-pointer text-white font-semibold px-8 py-7 rounded-2xl  ">
+  Book Appointment 📞
+</button>
+
+
+</div>
+<!-- 
+Map location -->
+<div class="flex justify-center mt-8 mb-12 rounded-3xl">
+  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d108838.95117855111!2d74.27860993906246!3d31.5181932920123!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3919111bf2763c45%3A0xb9c5fbde3592c4c5!2sLadies%20bag%20Manufacturers!5e0!3m2!1sen!2s!4v1759314374445!5m2!1sen!2s"
+    width="1000 "
+    height="450" 
+    style="border:0;" 
+    allowfullscreen="" 
+    loading="lazy"  
+    referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </div>
+
+<!-- footer code -->
+ <footer >
+        <div class="bg-gray-900 text-white py-10 grid grid-cols-4 mb-7 md:grid-cols-4 gap-x-20 px-8 md:px-12">
+           <!-- by me code -->
+            <div class="    hidden md:block   mb-6 md:mb-0">
+                <h3 class="text-xl font-bold mb-2">Company</h3>
+                <p class="text-gray-400">© 2025 Bag Manufacturers. All rights reserved.</p>
+                <p class="   text-gray-400">Designed by M.AwaisSarwar by ❤</p>
+            </div>
+            
+            <!-- page links -->
+          
+            <div class="  mb-6 md:mb-0 pl-4">
+                <h3 class="text-xl font-bold mb-2">Quick Links</h3>
+                <ul>
+                    <li><a href="index.html" class="text-gray-400 hover:text-blue-300"> Home</a></li>
+                    <li><a href="aboutus.html" class="text-gray-400 hover:text-blue-300">About Us</a></li>
+                    <li><a href="imageupload.html" class="text-gray-400 hover:text-blue-300">Products</a></li>
+                    <li><a href="contactform.html" class="text-gray-400 hover:text-blue-300">Contact</a></li>
+                </ul>
+            </div>
+
+
+            <!-- social links -->
+              <div class="  mb-6 md:mb-0 pl-4">
+                <h3 class="text-xl font-bold mb-2">Social Links</h3>
+                <ul>
+                      <li>
+    <a href="https://www.facebook.com/share/1CgZ7qwRuW/?mibextid=wwXIfr" class="text-gray-400 hover:text-blue-300 flex items-center space-x-2"><i class="fab fa-facebook"></i><span>Facebook</span></a></li>
+    <a href="https://www.facebook.com/share/1CgZ7qwRuW/?mibextid=wwXIfr" class="text-gray-400 hover:text-blue-300 flex items-center space-x-2"><i class="fab fa-instagram"></i><span>Instagram</span></a></li>
+    <a href="loc-tim.html" class="text-gray-400 hover:text-blue-300 flex items-center space-x-2 mb-1"><i class="fas fa-map-marker-alt"></i><span>Location</span></a></li>
+    <button onclick="openWhatsApp()" class="bg-blue-500 p-1.5 text-sm rounded-xl text-white cursor-pointer hover:text-black hover:bg-blue-600"> <span>Whatsapp</span></button>
+                </ul>
+            </div>
+            
+            <!-- Contact Info -->
+            <div class="  mb-4 md:mb-0 pl-6">
+                <h3 class="text-xl font-bold mb-2">Contact Us</h3>
+                <p class="text-gray-400">Email: 
+                <input type="text" placeholder="Your email" class="p-1 rounded text-black outline-none mb-3 bg-amber-50 w-40 md:w-60">
+                </p>
+              <a href="contactform.html">  <button class="bg-blue-500 p-1.5 text-sm rounded-xl mt-[30px] text-white cursor-pointer hover:text-black hover:bg-blue-600">Submit</button></a>
+
+            
+                 
+
+        </div>
+           <div class="   md:hidden  text-center mt-10 col-span-4">
+            <p class="text-gray-400">© 2025 Bag Manufacturers. All rights reserved.</p>
+             <p class="   text-gray-400">Designed by M.AwaisSarwar by ❤</p>
+           </div>
+                        
+ </footer>
+
+
+
+
+
+
+
+ 
+<script src="../js/script.js"></script>
+</body>
+</html>
